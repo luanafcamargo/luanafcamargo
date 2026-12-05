@@ -1,16 +1,13 @@
-## Hi there 👋
+# Olá, eu sou a Luana 👋
 
-<!--
-**luanafcamargo/luanafcamargo** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Estudante de Ciência da Computação (Newton Paiva), em Belo Horizonte – MG.
 
-Here are some ideas to get you started:
+## O que estou estudando
+- Lógica de programação
+- Banco de dados (SQL e MySQL)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Projetos
+- [Sistema de Biblioteca – MySQL](https://github.com/luanafcamargo/sistema-biblioteca-mysql): modelagem e criação de um banco de dados relacional.
+
+## Contato
+[LinkedIn](https://www.linkedin.com/in/luana-camargo-422b4a305)
